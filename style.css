@@ -1,0 +1,81 @@
+/* Global Styles */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f8;
+  color: #333;
+}
+
+/* Header */
+.site-header {
+  background-color: #1f2933;
+  color: #ffffff;
+  padding: 24px;
+  text-align: center;
+}
+
+.site-header h1 {
+  margin: 0;
+}
+
+.site-header p {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+/* Main Section */
+.jobs-section {
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 0 16px;
+}
+
+.jobs-section h2 {
+  margin-bottom: 24px;
+}
+
+/* Job Card */
+.job-card {
+  background-color: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.job-card h3 {
+  margin-top: 0;
+}
+
+.job-card p {
+  margin: 6px 0;
+}
+
+/* Button */
+.apply-btn {
+  display: inline-block;
+  margin-top: 12px;
+  text-decoration: none;
+  background-color: #2563eb;
+  color: #ffffff;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.apply-btn:hover {
+  background-color: #1d4ed8;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #e5e7eb;
+  text-align: center;
+  padding: 16px;
+  margin-top: 40px;
+  font-size: 14px;
+}
